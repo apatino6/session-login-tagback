@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- basic page setup -->
+  <meta charset="UTF-8">
+  <title>tagback sign up</title>
+</head>
+<body>
+  <h1>sign up</h1>
+
+  <!-- this form sends the new account info to /signup -->
+  <form method="post" action="/signup">
+    <p>username <input type="text" name="username" required></p>
+    <p>email <input type="email" name="email" required></p>
+    <p>password <input type="password" name="password" required></p>
+    <button type="submit">sign up</button>
+  </form>
+
+  <!-- link back to login -->
+  <p>already have an account <a href="login.html">login here</a></p>
+</body>
+</html>
